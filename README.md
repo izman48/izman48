@@ -1,31 +1,35 @@
-### Hi, I'm Iesa 👋
+### Hi, I'm Iesa
 
-London-based engineer. I enjoy building cool stuff, and I'm founding nilu inc. More at [iesawazeer.com](https://iesawazeer.com/).
+Engineer based in London. I like building things, and I'm founding nilu inc. More at [iesawazeer.com](https://iesawazeer.com/).
 
 # How to work with me
 
-A shortcut for anyone collaborating with me, written for myself rather than any employer.
+Notes for anyone who works with me. This is personal and does not speak for any employer.
 
 ## If you're sending me something
 
-Lead with the ask, and put it where I can't miss it — first line, not paragraph three. Tell me what you've tried and where you got stuck, not just that it's broken. I'd rather see the rough draft on day one than the polished thing a week late and pointed the wrong way — that's true of code, docs, everything.
+Put the ask in the first line. Tell me what you tried and where you got stuck. "It's broken" on its own gives me nothing to work with.
 
-Default to writing it down over talking about it — a message, a PR comment, a doc. It's searchable later and it forces the thinking to actually happen. The exception is when I'm the blocker: then just interrupt me.
+Send me the rough draft early. A rough draft on day one is more useful to me than a polished version a week later that solves the wrong problem.
+
+Write it down if you can. A message or a PR comment is fine. I can search it later, and writing makes you think it through. If I'm the one blocking you, ignore this and interrupt me.
 
 ## If I'm sending you something
 
-I'll ask a lot of questions up front, before I start — I'd rather we're properly aligned than find out three days in that I built the wrong thing. That's the front-loaded part; once I'm actually building, I'm not narrating progress.
+Most of my questions come before I start, and this is also when I experiment. I want us to agree on what I'm building before I build it. Once I start, I go quiet until there is something to show.
 
-I'll tell you what I want from you when I hand something over. If I ask for a review early, I'll say what kind (sanity check vs. full review). If I don't say, assume I've tested it thoroughly myself and I'm asking for the full review — I don't hand off half-baked work by default.
+When I hand something over, I'll say what I want from you. If I ask for a review early, I'll say if it's a sanity check or a full review. If I say nothing, I've tested it myself and I want the full review.
 
-I like experimenting and understanding things properly before I commit to an approach, but that happens in the questions phase, not in what lands in your inbox.
+If I'm slow to reply, I'm probably heads-down. Nudge me if it's urgent.
 
-Slow replies usually mean heads-down, not ignoring you — nudge me if it's actually urgent.
+## How I think about the work
 
-## How I think about the work itself
+I question the problem a lot. I want to be sure that we solve the real problem, and that the solution is the best one for it. The only way I know to do that is to break the problem down and keep asking questions until I understand it. So bear with me :)
 
-Depth over breadth. I'd rather get one part of a system genuinely right than have five half-built features. If a claim's checkable, I'd rather prove it (benchmark, test, graph) than assert it.
+I like distractions. When I find something new and interesting, I want to work on it, and that can become a lot of different things at once. I use a few techniques to stay focused and organised. If you see me drift, pull me back.
+
+I prefer to finish one part of a system well before I start the next. If a claim can be checked, I'll show the benchmark, test or graph.
 
 ## Reach me
 
-**Discord:** `izman48` — quickest way to get my attention.
+Discord: `izman48`. This is the fastest way to get my attention.
